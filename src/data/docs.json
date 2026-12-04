@@ -1,0 +1,112 @@
+[
+ {
+  "id": "pdf-resume",
+  "kind": "pdf",
+  "name": "이력서 PDF",
+  "desc": "사이트 「이력서」 화면을 인쇄한 판. 바로 제출하기 좋은 PDF",
+  "pages": 4,
+  "file": "/files/eunji-resume.pdf",
+  "fileName": "이은지_이력서.pdf",
+  "pdf": "/files/eunji-resume.pdf",
+  "dir": "preview-docs"
+ },
+ {
+  "id": "pdf-detail",
+  "kind": "pdf",
+  "name": "경력기술서 PDF",
+  "desc": "회사 소개 · 담당 업무를 인쇄한 판",
+  "pages": 2,
+  "file": "/files/eunji-career-detail.pdf",
+  "fileName": "이은지_경력기술서.pdf",
+  "pdf": "/files/eunji-career-detail.pdf",
+  "dir": "preview-docs"
+ },
+ {
+  "id": "pdf-letter",
+  "kind": "pdf",
+  "name": "자기소개서 PDF",
+  "desc": "사이트 「자기소개서」 화면을 인쇄한 판",
+  "pages": 3,
+  "file": "/files/eunji-cover-letter.pdf",
+  "fileName": "이은지_자기소개서.pdf",
+  "pdf": "/files/eunji-cover-letter.pdf",
+  "dir": "preview-docs"
+ },
+ {
+  "id": "slides-mono",
+  "kind": "slides",
+  "name": "슬라이드 · 미니멀형",
+  "desc": "흰 바탕 · 검정 글자 · 주홍 한 점. 면접 발표용",
+  "pages": 22,
+  "file": "/files/eunji-slides-mono.pptx",
+  "fileName": "이은지_슬라이드_미니멀형.pptx",
+  "pdf": "/files/eunji-slides-mono.pdf",
+  "dir": "preview-slides"
+ },
+ {
+  "id": "slides-night",
+  "kind": "slides",
+  "name": "슬라이드 · 지표형",
+  "desc": "어두운 바탕 · 민트 숫자. 경력 수치를 앞세운 발표용",
+  "pages": 22,
+  "file": "/files/eunji-slides-night.pptx",
+  "fileName": "이은지_슬라이드_지표형.pptx",
+  "pdf": "/files/eunji-slides-night.pdf",
+  "dir": "preview-slides"
+ },
+ {
+  "id": "slides-journal",
+  "kind": "slides",
+  "name": "슬라이드 · 보고서형",
+  "desc": "아이보리 · 버건디 · 명조 제목. 기관 · 공공 제출용",
+  "pages": 22,
+  "file": "/files/eunji-slides-journal.pptx",
+  "fileName": "이은지_슬라이드_보고서형.pptx",
+  "pdf": "/files/eunji-slides-journal.pdf",
+  "dir": "preview-slides"
+ },
+ {
+  "id": "word-letter",
+  "kind": "word",
+  "name": "자기소개서 (기본형)",
+  "desc": "경력 요약 · 회사별 경력(본인 글) · 데이터 · AI · 평가 · 입사 후 포부. 회사마다 고쳐 쓰는 판",
+  "pages": 6,
+  "file": "/files/eunji-word-letter.docx",
+  "fileName": "이은지_자기소개서.docx",
+  "pdf": "/files/eunji-word-letter.pdf",
+  "dir": "preview-docs"
+ },
+ {
+  "id": "word-resume",
+  "kind": "word",
+  "name": "이력서 (기본형)",
+  "desc": "표지 · 차례 · 프로필 · 경력사항 · 학력 · 자격 · 교육 · 자기소개서. 워드에서 고쳐 쓰는 기본판",
+  "pages": 11,
+  "file": "/files/eunji-word-resume.docx",
+  "fileName": "이은지_이력서.docx",
+  "pdf": "/files/eunji-word-resume.pdf",
+  "dir": "preview-docs"
+ },
+ {
+  "id": "word-detail",
+  "kind": "word",
+  "name": "경력기술서 (기본형)",
+  "desc": "회사 소개 · 담당 업무 · 프로젝트 7건 — 경력기술서 원문 그대로",
+  "pages": 9,
+  "file": "/files/eunji-word-detail.docx",
+  "fileName": "이은지_경력기술서.docx",
+  "pdf": "/files/eunji-word-detail.pdf",
+  "dir": "preview-docs"
+ },
+ {
+  "id": "word-all",
+  "kind": "word",
+  "name": "종합본 (인쇄형)",
+  "desc": "이력서 · 경력기술서 · 프로젝트 · 자기소개서를 한 권으로. 다크퍼플 인쇄판",
+  "pages": 28,
+  "file": "/files/eunji-word-all.docx",
+  "fileName": "이은지_종합본.docx",
+  "pdf": "/files/eunji-word-all.pdf",
+  "dir": "preview-docs"
+ }
+]

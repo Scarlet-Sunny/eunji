@@ -1,0 +1,28 @@
+{
+  "name": "eunji",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "check:data": "npx vite-node scripts/check-data.ts",
+    "pdf": "node scripts/make-pdfs.mjs",
+    "build:student": "tsc -b && VITE_BASE=./ vite build --outDir build/student && rm -f build/student/CNAME && touch build/student/.nojekyll",
+    "docs": "npx vite-node scripts/deckgen/export-profile.ts && ../../04-templates/deckgen/.venv/bin/python scripts/deckgen/build.py"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.13.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^5.1.1",
+    "playwright-core": "^1.65.1",
+    "typescript": "~5.8.3",
+    "vite": "^7.3.1"
+  }
+}
